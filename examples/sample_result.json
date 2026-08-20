@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "index": "上证指数",
+    "requested_date": "2026-08-20",
+    "method": "questionnaire_v1"
+  },
+  "snapshot": {
+    "date": "2026-08-20",
+    "close": 4168.83,
+    "support": 4204.35,
+    "support_source": "ma60",
+    "resistance": 4204.35,
+    "resistance_source": "ma60",
+    "strong_support": 3855.64,
+    "volume_ratio": 1.464,
+    "rsi14": 38.51,
+    "ma60": 4204.35,
+    "ma360": 3855.64
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "title": "大级别状态",
+      "answer_code": "B",
+      "answer_label": "仍在MA360上方，处于中间/偏强状态",
+      "score": 1,
+      "mode": "auto",
+      "metrics": {
+        "close": 4168.827898848137,
+        "ma60": 4204.349658438218,
+        "ma360": 3855.6422412640472
+      },
+      "note": ""
+    },
+    {
+      "id": "Q2",
+      "title": "关键支撑是否失守",
+      "answer_code": "D",
+      "answer_label": "收盘明确跌破关键支撑",
+      "score": -3,
+      "mode": "auto",
+      "metrics": {
+        "support": 4204.349658438218,
+        "low": 4163.59340712243,
+        "close": 4168.827898848137
+      },
+      "note": ""
+    },
+    {
+      "id": "Q3",
+      "title": "价格处于支撑/压力什么位置",
+      "answer_code": "E",
+      "answer_label": "有效跌破重要支撑",
+      "score": -2,
+      "mode": "auto",
+      "metrics": {
+        "close": 4168.827898848137,
+        "support": 4204.349658438218,
+        "resistance": 4204.349658438218
+      },
+      "note": ""
+    },
+    {
+      "id": "Q4",
+      "title": "上一波上涨回撤比例",
+      "answer_code": "E",
+      "answer_label": "跌破上涨起点",
+      "score": -2,
+      "mode": "auto",
+      "metrics": {
+        "swing_low": 4302.771338372205,
+        "swing_high": 4445.068309162599,
+        "ratio": 1.9412950871692758
+      },
+      "note": "波段起止为程序代理识别，不等于原作者手工数浪。"
+    },
+    {
+      "id": "Q5",
+      "title": "成交量状态",
+      "answer_code": "D",
+      "answer_label": "破位同时明显放量",
+      "score": -2,
+      "mode": "auto",
+      "metrics": {
+        "volume_ratio": 1.4639130814638794
+      },
+      "note": ""
+    },
+    {
+      "id": "Q6",
+      "title": "多周期底部确认",
+      "answer_code": "P",
+      "answer_label": "自定义代理底部信号偏弱",
+      "score": 1,
+      "mode": "proxy",
+      "metrics": {
+        "points": 2,
+        "near_support": true,
+        "rsi_low": false,
+        "macd_hist_turn_up": true,
+        "rsi14": 38.51193978084331
+      },
+      "note": "代理=支撑附近+RSI<35+MACD柱改善；不是原作者公式。"
+    },
+    {
+      "id": "Q7",
+      "title": "波浪/结构位置",
+      "answer_code": "F",
+      "answer_label": "看不出来",
+      "score": 0,
+      "mode": "manual",
+      "metrics": {},
+      "note": "第一版保留人工判断，避免伪自动数浪。"
+    },
+    {
+      "id": "Q8",
+      "title": "股指期货机构持仓变化",
+      "answer_code": "D",
+      "answer_label": "略偏空",
+      "score": -1,
+      "mode": "proxy",
+      "metrics": {
+        "available": true,
+        "net_change": -4200,
+        "citic_net_change": 1300,
+        "by_variety": {
+          "IF": {
+            "long_chg": 1500,
+            "short_chg": 600
+          },
+          "IH": {
+            "long_chg": 700,
+            "short_chg": 1100
+          },
+          "IC": {
+            "long_chg": -100,
+            "short_chg": 1600
+          },
+          "IM": {
+            "long_chg": -900,
+            "short_chg": 2100
+          }
+        },
+        "source": "demo"
+      },
+      "note": "前20会员跨合约聚合，不等于原作者“所有机构”算法。"
+    },
+    {
+      "id": "Q9",
+      "title": "机构是否出现异常大变化",
+      "answer_code": "B",
+      "answer_label": "未出现1万手级净变化",
+      "score": 0,
+      "mode": "proxy",
+      "metrics": {
+        "net_change": -4200.0
+      },
+      "note": "V1沿用1万手阈值；后续可改为60日Z-score。"
+    },
+    {
+      "id": "Q10",
+      "title": "宽基ETF份额变化",
+      "answer_code": "A",
+      "answer_label": "多只宽基ETF份额明显增加",
+      "score": 2,
+      "mode": "proxy",
+      "metrics": {
+        "available": true,
+        "total_share_change": 1200000000.0,
+        "items": {
+          "510300": {
+            "name": "沪深300ETF",
+            "share_change": 120000000.0
+          },
+          "510050": {
+            "name": "上证50ETF",
+            "share_change": 240000000.0
+          },
+          "510500": {
+            "name": "中证500ETF",
+            "share_change": 360000000.0
+          },
+          "512100": {
+            "name": "中证1000ETF",
+            "share_change": 480000000.0
+          }
+        },
+        "source": "demo"
+      },
+      "note": "只能确认份额变化，不能据此确认“国家队”身份。"
+    },
+    {
+      "id": "Q11",
+      "title": "原作者情绪指标状态",
+      "answer_code": "U",
+      "answer_label": "未知",
+      "score": 0,
+      "mode": "unknown",
+      "metrics": {},
+      "note": "原作者0~100情绪指标公式未公开，程序不伪造。"
+    },
+    {
+      "id": "Q12",
+      "title": "外围市场环境",
+      "answer_code": "B",
+      "answer_label": "外围涨跌不一",
+      "score": 0,
+      "mode": "auto",
+      "metrics": {
+        "纳斯达克": 0.8,
+        "标普500": 0.3,
+        "日经225": -0.4,
+        "韩国KOSPI": -0.7
+      },
+      "note": ""
+    }
+  ],
+  "score": -6,
+  "state": "风险优先",
+  "risk_override": "核心支撑收盘确认破位：风险控制优先",
+  "scenarios": [
+    {
+      "name": "A 偏多剧本",
+      "condition": "守住 4204.35 且有效突破 4204.35",
+      "action": "维持/逐步增加风险敞口，不追单根急涨",
+      "target": "先看前高或压力上方约1%~2%；当前参考 4267.41"
+    },
+    {
+      "name": "B 破位剧本",
+      "condition": "跌破 4204.35 且无法快速收回",
+      "action": "暂停做多或减仓，等待下一支撑重新评估",
+      "target": "下一参考支撑 3855.64"
+    },
+    {
+      "name": "C 大级别失效",
+      "condition": "有效跌破强支撑 3855.64",
+      "action": "将原偏多假设判定失效，重新识别市场状态",
+      "target": "不预设抄底点，等待新结构"
+    }
+  ],
+  "data_quality": {
+    "unknown_questions": [
+      "Q11"
+    ],
+    "proxy_questions": [
+      "Q6",
+      "Q8",
+      "Q9",
+      "Q10"
+    ],
+    "warning": "评分是本项目V1规则，不是原作者公开模型。"
+  }
+}

@@ -1,0 +1,19 @@
+[project]
+name = "market-analyzer"
+version = "0.1.0"
+description = "Questionnaire-driven A-share market analysis prototype"
+requires-python = ">=3.12"
+dependencies = [
+  "akshare>=1.18.92,<2",
+  "gradio>=6,<7",
+  "numpy>=2,<3",
+  "pandas>=2.2,<3",
+  "PyYAML>=6,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
