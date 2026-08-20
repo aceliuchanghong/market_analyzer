@@ -177,7 +177,6 @@ __marimo__
 marimo.toml
 cache.duckdb
 logs/
-data/
 output*
 %OUTDIR%
 *.aux
@@ -201,7 +200,6 @@ layouts/
 models/
 *.mp3
 *.wav
-data/
 *.srt
 *.mp4
 temp_export*

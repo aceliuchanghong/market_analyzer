@@ -14,7 +14,7 @@
 | Q8 机构持仓 | long_chg, short_chg | Σ(long_chg-short_chg) | +2~ -2 | CFFEX前20会员 | proxy |
 | Q9 异常机构变化 | Q8 net_change | ±10000手为V1阈值 | +2/0/-2 | CFFEX前20会员 | proxy |
 | Q10 宽基ETF | ETF shares_t-shares_t-1 | 监控ETF份额合计变化 | +2/+1/0/-1 | 上交所ETF份额 | proxy |
-| Q11 情绪 | 原作者0~100指标 | 原公式未知，仅人工录入 | +2~ -2 | 暂无 | manual/unknown |
+| Q11 情绪 | 0~100指标 | 原公式未知，仅人工录入 | +2~ -2 | 暂无 | manual/unknown |
 | Q12 外围 | 各指数日收益 | 3个以上同向则±1 | +1/0/-1 | 全球指数 | auto |
 
 ## 两条硬规则

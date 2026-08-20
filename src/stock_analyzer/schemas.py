@@ -2,6 +2,7 @@ from __future__ import annotations
 from dataclasses import dataclass, asdict, field
 from typing import Any
 
+
 @dataclass
 class QuestionResult:
     id: str
@@ -13,12 +14,14 @@ class QuestionResult:
     metrics: dict[str, Any] = field(default_factory=dict)
     note: str = ""
 
+
 @dataclass
 class Scenario:
     name: str
     condition: str
     action: str
     target: str
+
 
 @dataclass
 class AnalysisResult:
